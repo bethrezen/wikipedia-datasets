@@ -1,0 +1,12 @@
+# Requirements for ruwiki/ruwikinews dataset builder
+
+# Core dependencies
+mwparserfromhell>=0.6.4      # MediaWiki markup parser
+tqdm>=4.65.0                  # Progress bars
+
+# HuggingFace ecosystem
+datasets>=2.14.0              # HuggingFace datasets library
+pyarrow>=12.0.0               # Parquet support
+
+# Optional: for pushing to HuggingFace Hub
+huggingface-hub>=0.16.0
